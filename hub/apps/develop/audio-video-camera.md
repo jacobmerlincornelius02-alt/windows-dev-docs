@@ -10,6 +10,9 @@ keywords:
 
 This article provides an index of development features that are related to scenarios involving audio, video, and camera in Windows apps.
 
+> [!NOTE]
+> Many articles related to media processing and creation have been updated to support WinUI 3 apps and are now available in the [Media processing and creation](media-authoring-processing/media-authoring-processing.md) section. These updated articles describe the recommended practices for working with audio, video, and images in Windows desktop apps using Windows App SDK. Articles about UWP-specific and legacy media features remain in the [UWP area](/windows/uwp/audio-video-camera/) of the documentation.
+
 
 ## Windows OS features
 
@@ -24,7 +27,7 @@ The following articles provide information about features available via WinRT AP
 | [Camera](./camera/camera.md) | Learn about how to use the camera or microphone to capture photos, video, or audio. |
 | [Media playback](/windows/uwp/audio-video-camera/media-playback/) | Learn about how to play back audio and video in your apps. |
 | [Visual layer](/windows/uwp/composition/visual-layer) | The Visual layer provides a high performance, retained-mode API for graphics, effects and animations, and is the foundation for all UI across Windows devices. |
-| [XAML platform](/windows/uwp/xaml-platform/) |  Describes the XAML language and concepts to apps that use a WinRT XAML-based UI, including XAML UI components provided by Windows 10 and later as well as WinUI. |
+| [XAML platform](/windows/apps/develop/platform/xaml/) |  Describes the XAML language and concepts to apps that use a WinRT XAML-based UI, including XAML UI components provided by Windows 10 and later as well as WinUI. |
 
 #### Win32 (C++ and COM) APIs
 
