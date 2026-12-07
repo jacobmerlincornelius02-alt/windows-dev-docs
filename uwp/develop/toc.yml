@@ -1,3 +1,4 @@
+items:
 - name: Overview
   href: index.md
 - name: App types
@@ -7,23 +8,6 @@
     items:
     - name: Take a Test API
       href: ../apps-for-education/take-a-test-api.md
-  - name: Enterprise apps
-    href: ../enterprise/index.md
-    items:
-    - name: Windows Information Protection (WIP)
-      href: ../enterprise/wip-hub.md
-      items:
-      - name: WIP developer guide
-        href: ../enterprise/wip-dev-guide.md
-    - name: Enterprise shared storage
-      href: ../enterprise/enterprise-shared-storage.md
-    - name: 'Tutorial: Create a customer database application'
-      href: ../enterprise/customer-database-tutorial.md
-      items:
-      - name: Customer database tutorial app structure
-        href: ../enterprise/customer-database-app-structure.md
-  - name: Progressive Web Apps
-    href: /microsoft-edge/progressive-web-apps
 - name: Audio, video, and camera
   href: ../audio-video-camera/index.md
   items:
@@ -34,8 +18,6 @@
       href: ../audio-video-camera/capture-photos-and-video-with-cameracaptureui.md
     - name: Display the camera preview
       href: ../audio-video-camera/simple-camera-preview-access.md
-    - name: Camera UI features for mobile devices
-      href: ../audio-video-camera/camera-ui-features-for-mobile-devices.md
     - name: Handle device and screen orientation with MediaCapture
       href: ../audio-video-camera/handle-device-orientation-with-mediacapture.md
     - name: Use OpenCV with MediaFrameReader
@@ -45,35 +27,11 @@
   - name: Media playback
     href: ../audio-video-camera/media-playback.md
     items:
-    - name: Play audio and video with MediaPlayer
-      href: ../audio-video-camera/play-audio-and-video-with-mediaplayer.md
-    - name: Media items, playlists, and tracks
-      href: ../audio-video-camera/media-playback-with-mediasource.md
-    - name: Integrate with the System Media Transport Controls
-      href: ../audio-video-camera/integrate-with-systemmediatransportcontrols.md
-      items:
-      - name: Manual control of the System Media Transport Controls
-        href: ../audio-video-camera/system-media-transport-controls.md
-    - name: System-supported timed metadata cues
-      href: ../audio-video-camera/system-supported-metadata-cues.md
-    - name: Create, schedule, and manage media breaks
-      href: ../audio-video-camera/create-schedule-and-manage-media-breaks.md
     - name: Play media in the background
       href: ../audio-video-camera/background-audio.md
       items:
       - name: Legacy background media playback
         href: ../audio-video-camera/legacy-background-media-playback.md
-    - name: Adaptive streaming
-      href: ../audio-video-camera/adaptive-streaming.md
-      items:
-      - name: HLS tag support
-        href: ../audio-video-camera/hls-tag-support.md
-      - name: DASH profile support
-        href: ../audio-video-camera/dash-profile-support.md
-    - name: Media casting
-      href: ../audio-video-camera/media-casting.md
-    - name: Enable audio playback from remote Bluetooth-connected devices
-      href: ../audio-video-camera/enable-remote-audio-playback.md
     - name: PlayReady DRM
       href: ../audio-video-camera/playready-client-sdk.md
       items:
@@ -83,49 +41,20 @@
         href: ../audio-video-camera/adaptive-streaming-with-playready.md
     - name: PlayReady Encrypted Media Extension
       href: ../audio-video-camera/playready-encrypted-media-extension.md
-  - name: Detect faces in images or videos
-    href: ../audio-video-camera/detect-and-track-faces-in-an-image.md
   - name: Custom video effects
     href: ../audio-video-camera/custom-video-effects.md
   - name: Custom audio effects
     href: ../audio-video-camera/custom-audio-effects.md
-  - name: Media compositions and editing
-    href: ../audio-video-camera/media-compositions-and-editing.md
-  - name: Audio device information properties
-    href: ../audio-video-camera/audio-device-information-properties.md
-  - name: Detect and respond to audio state changes
-    href: ../audio-video-camera/detect-and-respond-to-audio-state-changes.md
-  - name: Create, edit, and save bitmap images
-    href: ../audio-video-camera/imaging.md
-    items:
-    - name: Process bitmaps with OpenCV
-      href: ../audio-video-camera/process-software-bitmaps-with-opencv.md
-    - name: Process bitmaps with the LowLightFusion API
-      href: ../audio-video-camera/process-bitmaps-low-light-fusion.md
-    - name: BitmapEncoder options reference
-      href: ../audio-video-camera/bitmapencoder-options-reference.md
-    - name: Image metadata
-      href: ../audio-video-camera/image-metadata.md
-  - name: Transcode media files
-    href: ../audio-video-camera/transcode-media-files.md
+  - name: Process bitmaps with OpenCV
+    href: ../audio-video-camera/process-software-bitmaps-with-opencv.md
+  - name: Process bitmaps with the LowLightFusion API
+    href: ../audio-video-camera/process-bitmaps-low-light-fusion.md
   - name: Process media files in the background
     href: ../audio-video-camera/process-media-files-in-the-background.md
-  - name: Audio graphs
-    href: ../audio-video-camera/audio-graphs.md
-  - name: MIDI
-    href: ../audio-video-camera/midi.md
-  - name: Import media from a device
-    href: ../audio-video-camera/import-media-from-a-device.md
   - name: Camera-independent Flashlight
     href: ../audio-video-camera/camera-independent-flashlight.md
-  - name: Supported codecs
-    href: ../audio-video-camera/supported-codecs.md
-  - name: Query for installed codecs
-    href: ../audio-video-camera/codec-query.md
   - name: Supported media type strings
     href: ../audio-video-camera/supported-play-type-strings.md
-  - name: Screen capture
-    href: ../audio-video-camera/screen-capture.md
   - name: Screen capture to video
     href: ../audio-video-camera/screen-capture-video.md
   - name: HEVC playback for UWP apps on Xbox
@@ -139,8 +68,6 @@
       href: ../app-to-app/share-data.md
     - name: Receive data
       href: ../app-to-app/receive-data.md
-    - name: Copy and paste
-      href: ../app-to-app/copy-and-paste.md
   - name: Interprocess communication (IPC)
     href: ../communication/interprocess-communication.md
   - name: Networking and web services
@@ -229,38 +156,10 @@
   - name: Files, folders, and libraries
     href: ../files/index.md
     items:
-    - name: Enumerate and query files and folders
-      href: ../files/quickstart-listing-files-and-folders.md
-    - name: Create, write, and read a file
-      href: ../files/quickstart-reading-and-writing-files.md
-    - name: Best practices for writing to files
-      href: ../files/best-practices-for-writing-to-files.md
-    - name: Get file properties
-      href: ../files/quickstart-getting-file-properties.md
     - name: Open files and folders with a picker
       href: ../files/quickstart-using-file-and-folder-pickers.md
     - name: Save a file with a picker
       href: ../files/quickstart-save-a-file-with-a-picker.md
-    - name: Accessing HomeGroup content
-      href: ../files/quickstart-accessing-homegroup-content.md
-    - name: Determining availability of Microsoft OneDrive files
-      href: ../files/quickstart-determining-availability-of-microsoft-onedrive-files.md
-    - name: Files and folders in the Music, Pictures, and Videos libraries
-      href: ../files/quickstart-managing-folders-in-the-music-pictures-and-videos-libraries.md
-    - name: Thumbnail images
-      href: ../files/thumbnails.md
-    - name: Track recently used files and folders
-      href: ../files/how-to-track-recently-used-files-and-folders.md
-    - name: Track file system changes in the background
-      href: ../files/change-tracking-filesystem.md
-    - name: Access the SD card
-      href: ../files/access-the-sd-card.md
-    - name: File access permissions
-      href: ../files/file-access-permissions.md
-    - name: Fast access to file properties in UWP
-      href: ../files/fast-file-properties.md
-  - name: Machine Learning
-    href: /windows/ai/
 - name: Deployment
   items:
   - name: Choose a UWP version
@@ -272,8 +171,6 @@
       href: ../debug-test-perf/deploying-and-debugging-uwp-apps.md
     - name: Testing and debugging tools for PLM
       href: ../debug-test-perf/testing-debugging-plm.md
-    - name: Test with the Microsoft Emulator for Windows
-      href: ../debug-test-perf/test-with-the-emulator.md
     - name: Test Surface Hub apps using Visual Studio
       href: ../debug-test-perf/test-surface-hub-apps-using-visual-studio.md
     - name: Deploy an app through loose file registration
@@ -285,8 +182,6 @@
       items:
       - name: Windows Device Portal for Desktop
         href: ../debug-test-perf/device-portal-desktop.md
-      - name: Windows Device Portal for Mobile
-        href: ../debug-test-perf/device-portal-mobile.md
       - name: Windows Device Portal core REST APIs
         href: ../debug-test-perf/device-portal-api-core.md
       - name: Write a custom plugin for Windows Device Portal
@@ -308,28 +203,10 @@
         href: ../debug-test-perf/planning-and-measuring-performance.md
       - name: Optimize background activity
         href: ../debug-test-perf/optimize-background-activity.md
-      - name: ListView and GridView UI optimization
-        href: ../debug-test-perf/optimize-gridview-and-listview.md
-      - name: ListView and GridView data virtualization
-        href: ../debug-test-perf/listview-and-gridview-data-optimization.md
-      - name: Improve garbage collection performance
-        href: ../debug-test-perf/improve-garbage-collection-performance.md
       - name: Keep the UI thread responsive
         href: ../debug-test-perf/keep-the-ui-thread-responsive.md
-      - name: Optimize your XAML markup
-        href: ../debug-test-perf/optimize-xaml-loading.md
-      - name: Optimize your XAML layout
-        href: ../debug-test-perf/optimize-your-xaml-layout.md
-      - name: MVVM and language performance tips
-        href: ../debug-test-perf/mvvm-performance-tips.md
-      - name: Best practices for your app's startup performance
-        href: ../debug-test-perf/best-practices-for-your-app-s-startup-performance.md
-      - name: Optimize animations, media, and images
-        href: ../debug-test-perf/optimize-animations-and-media.md
       - name: Optimize suspend/resume
         href: ../debug-test-perf/optimize-suspend-resume.md
-      - name: Optimize file access
-        href: ../debug-test-perf/optimize-file-access.md
       - name: Windows Runtime components and optimizing interop
         href: ../debug-test-perf/windows-runtime-components-and-optimizing-interop.md
       - name: Tools for profiling and performance
@@ -639,118 +516,6 @@
 - name: Devices, sensors, and power
   href: ../devices-sensors/index.md
   items:
-  - name: Enable device capabilities
-    href: ../devices-sensors/enable-device-capabilities.md
-  - name: Enable usermode access
-    href: ../devices-sensors/enable-usermode-access.md
-  - name: Enumerate devices
-    href: ../devices-sensors/enumerate-devices.md
-    items:
-    - name: Build a device selector
-      href: ../devices-sensors/build-a-device-selector.md
-    - name: Enumerate devices over a network
-      href: ../devices-sensors/enumerate-devices-over-a-network.md
-    - name: Device information properties
-      href: ../devices-sensors/device-information-properties.md
-    - name: AEP service class IDs
-      href: ../devices-sensors/aep-service-class-ids.md
-  - name: Pair devices
-    href: ../devices-sensors/pair-devices.md
-  - name: Pairing a set
-    href: ../devices-sensors/pairing-a-set.md
-  - name: Dynamic lighting
-    href: ../devices-sensors/lighting-dynamic-lamparray.md
-  - name: Point of Service
-    href: ../devices-sensors/point-of-service.md
-    items:
-    - name: Basics
-      href: ../devices-sensors/pos-basics.md
-      items:
-      - name: Capability declaration
-        href: ../devices-sensors/pos-basics-capability.md
-      - name: Enumerating PointofService devices
-        href: ../devices-sensors/pos-basics-enumerating.md
-      - name: PointOfService device objects
-        href: ../devices-sensors/pos-basics-deviceobject.md
-      - name: PointofService device claim and enable model
-        href: ../devices-sensors/pos-basics-claim.md
-      - name: PointOfService device sharing
-        href: ../devices-sensors/pos-basics-sharing.md
-      - name: Getting started
-        href: ../devices-sensors/pos-get-started.md
-    - name: Hardware support
-      href: ../devices-sensors/pos-device-support.md
-    - name: Barcode scanner
-      href: ../devices-sensors/pos-barcodescanner.md
-      items:
-      - name: Support specific applications
-        href: ../devices-sensors/pos-barcodescanner-configure.md
-      - name: Use a software trigger
-        href: ../devices-sensors/pos-barcodescanner-software-trigger.md
-      - name: Working with symbologies
-        href: ../devices-sensors/pos-barcodescanner-symbologies.md
-      - name: Obtain and understand barcode data
-        href: ../devices-sensors/pos-barcodescanner-scan-data.md
-      - name: Camera barcode scanner
-        href: ../devices-sensors/pos-camerabarcode.md
-        items:
-        - name: System requirements
-          href: ../devices-sensors/pos-camerabarcode-system-requirements.md
-        - name: Getting started
-          href: ../devices-sensors/pos-camerabarcode-get-started.md
-        - name: Hosting a camera preview
-          href: ../devices-sensors/pos-camerabarcode-hosting-preview.md
-        - name: Enable/disable camera barcode scanner
-          href: ../devices-sensors/pos-camerabarcode-enable-disable.md
-        - name: Supported symbologies
-          href: ../devices-sensors/pos-camerabarcode-symbologies.md
-        - name: Advanced configuration
-          href: ../devices-sensors/pos-camerabarcode-advancedconfig.md
-    - name: Magnetic stripe reader
-      href: ../devices-sensors/pos-magnetic-stripe-reader.md
-      items:
-      - name: Obtain and understand magnetic stripe data
-        href: ../devices-sensors/pos-magnetic-stripe-reader-data.md
-    - name: POSPrinter
-      href: ../devices-sensors/pos-printer.md
-      items:
-      - name: Epson ESC/POS with formatting
-        href: ../devices-sensors/epson-esc-pos-with-formatting.md
-  - name: Sensors
-    href: ../devices-sensors/sensors.md
-    items:
-    - name: Calibrate sensors
-      href: ../devices-sensors/calibrate-sensors.md
-    - name: Sensor orientation
-      href: ../devices-sensors/sensor-orientation.md
-    - name: Use the accelerometer
-      href: ../devices-sensors/use-the-accelerometer.md
-    - name: Use the compass
-      href: ../devices-sensors/use-the-compass.md
-    - name: Use the gyrometer
-      href: ../devices-sensors/use-the-gyrometer.md
-    - name: Use the inclinometer
-      href: ../devices-sensors/use-the-inclinometer.md
-    - name: Use the light sensor
-      href: ../devices-sensors/use-the-light-sensor.md
-    - name: Use the orientation sensor
-      href: ../devices-sensors/use-the-orientation-sensor.md
-  - name: Bluetooth
-    href: ../devices-sensors/bluetooth.md
-    items:
-    - name: RFCOMM
-      href: ../devices-sensors/send-or-receive-files-with-rfcomm.md
-    - name: Bluetooth Low Energy
-      href: ../devices-sensors/bluetooth-low-energy-overview.md
-      items:
-      - name: GATT client
-        href: ../devices-sensors/gatt-client.md
-      - name: GATT server
-        href: ../devices-sensors//gatt-server.md
-      - name: Advertisements
-        href: ../devices-sensors/ble-beacon.md
-    - name: Bluetooth developer FAQ
-      href: ../devices-sensors/bluetooth-dev-faq.yml
   - name: 3D printing
     href: ../devices-sensors/3d-printing.md
     items:
@@ -758,15 +523,73 @@
       href: ../devices-sensors/3d-print-from-app.md
     - name: Generate a 3MF package
       href: ../devices-sensors/3d-generate-3mf.md
-  - name: NFC
-    href: ../devices-sensors/nfc.md
-    items:
-    - name: Create an NFC Smart Card app
-      href: ../devices-sensors/host-card-emulation.md
-  - name: Get battery information
-    href: ../devices-sensors/get-battery-info.md
   - name: Customize the print workflow
     href: ../devices-sensors/print-workflow-customize.md
+- name: Host XAML controls (XAML Islands)
+  items:
+  - name: Overview
+    href: ../xaml-islands/xaml-islands.md
+  - name: Using the XAML hosting API
+    href: ../xaml-islands/using-the-xaml-hosting-api.md
+  - name: Advanced scenarios
+    href: ../xaml-islands/advanced-scenarios-xaml-islands-cpp.md
+  - name: XAML Islands in WPF and Windows Forms apps
+    items:
+    - name: Host a UWP XAML control
+      href: ../xaml-islands/host-standard-control-with-xaml-islands.md
+    - name: Host a custom XAML control
+      href: ../xaml-islands/host-custom-control-with-xaml-islands.md
+  - name: XAML Islands in C++ desktop apps
+    items:
+    - name: Host a standard XAML control
+      href: ../xaml-islands/host-standard-control-with-xaml-islands-cpp.md
+    - name: Host a custom XAML control
+      href: ../xaml-islands/host-custom-control-with-xaml-islands-cpp.md
+- name: Input
+  items:
+  - name: Gaze
+    href: ../ui-input/gaze-interactions.md
+  - name: Gamepad and remote control
+    href: ../ui-input/gamepad-and-remote-interactions.md
+  - name: Input injection
+    href: ../ui-input/input-injection.md
+  - name: Pen and Windows Ink
+    href: ../ui-input/pen-and-stylus-interactions.md
+    items:
+    - name: Pen interactions and haptic (tactile) feedback
+      href: ../ui-input/pen-haptics.md
+    - name: 'Tutorial: Add Inking support to your app'
+      href: ../ui-input/ink-walkthrough.md
+    - name: Recognize ink strokes
+      href: ../ui-input/convert-ink-to-text.md
+    - name: Store and retrieve ink strokes
+      href: ../ui-input/save-and-load-ink.md
+    - name: Add an InkToolbar
+      href: ../ui-input/ink-toolbar.md
+    - name: Handwriting view
+      href: ../ui-input/text-handwriting-view.md
+    - name: Ink controls
+      href: ../ui-input/inking-controls.md
+  - name: Speech interactions
+    href: ../ui-input/speech-interactions.md
+    items:
+    - name: Speech recognition
+      href: ../ui-input/speech-recognition.md
+    - name: Specify the speech recognizer language
+      href: ../ui-input/specify-the-speech-recognizer-language.md
+    - name: Define custom recognition constraints
+      href: ../ui-input/define-custom-recognition-constraints.md
+    - name: Continuous dictation
+      href: ../ui-input/enable-continuous-dictation.md
+    - name: Audio input issues
+      href: ../ui-input/manage-issues-with-audio-input.md
+    - name: Speech recognition timeouts
+      href: ../ui-input/set-speech-recognition-timeouts.md
+  - name: Surface Dial
+    href: ../ui-input/windows-wheel-interactions.md
+    items:
+    - name: 'Tutorial: Add Surface Dial support to your app'
+      href: ../ui-input/radialcontroller-walkthrough.md
 - name: Launching, resuming, and background tasks
   href: ../launch-resume/index.md
   items:
@@ -801,6 +624,8 @@
         href: ../launch-resume/secondary-tiles-pinning.md
       - name: Pin to taskbar
         href: ../launch-resume/secondary-tiles-pin-to-taskbar.md
+    - name: Construction guidelines for Windows 10 icons
+      href: ../launch-resume/live-tile-icons.md
     - name: Tile content
       href: ../launch-resume/create-adaptive-tiles.md
     - name: Tile content schema
@@ -815,6 +640,8 @@
       href: ../launch-resume/primary-tile-apis.md
     - name: Tile, toast notification support for language, scale, contrast
       href: ../launch-resume/tile-toast-language-scale-contrast.md
+    - name: App notifications
+      href: app-notifications-uwp.md
   - name: Splash screens
     href: ../launch-resume/splash-screens.md
     items:
@@ -1000,6 +827,8 @@
     items:
     - name: Overview
       href: ../dotnet-native/index.md
+    - name: Modernize with .NET and Native AOT
+      href: ../dotnet-native/modernize-uwp-apps-with-dotnet.md
     - name: .NET Native and compilation
       href: ../dotnet-native/net-native-and-compilation.md
     - name: Get started
@@ -1107,81 +936,6 @@
         href: ../security/companion-device-unlock.md
       - name: Web authentication broker
         href: ../security/web-authentication-broker.md
-    - name: Cryptography
-      href: ../security/cryptography.md
-      items:
-      - name: Certificates
-        href: ../security/certificates.md
-      - name: Cryptographic keys
-        href: ../security/cryptographic-keys.md
-      - name: Data protection
-        href: ../security/data-protection.md
-      - name: MACs, hashes, and signatures
-        href: ../security/macs-hashes-and-signatures.md
-      - name: Export restrictions on cryptography
-        href: ../security/export-restrictions-on-cryptography.md
-      - name: Common cryptography tasks
-        href: ../security/common-cryptography-tasks.md
-        items:
-        - name: Create random numbers
-          href: ../security/create-random-numbers.md
-        - name: Compare buffers
-          href: ../security/compare-buffers.md
-        - name: Convert between strings and binary data
-          href: ../security/convert-between-strings-and-binary-data.md
-        - name: Copy to and from byte arrays
-          href: ../security/copy-to-and-from-byte-arrays.md
-        - name: Encode and decode data
-          href: ../security/encode-and-decode-data.md
-  - name: Visual layer
-    href: ../composition/visual-layer.md
-    items:
-    - name: Composition visual
-      href: ../composition/composition-visual-tree.md
-    - name: Composition animations
-      href: ../composition/composition-animation.md
-      items:
-      - name: Time animations
-        href: ../composition/time-animations.md
-      - name: Relation animations
-        href: ../composition/relation-animations.md
-      - name: Natural animations
-        href: ../composition/natural-animations.md
-        items:
-        - name: Spring animations
-          href: ../composition/spring-animations.md
-      - name: Input-driven animations
-        href: ../composition/input-driven-animations.md
-        items:
-        - name: Scroll-based animations
-          href: ../composition/scroll-input-animations.md
-        - name: Pointer-based animations
-          href: ../composition/pointer-input-animations.md
-        - name: Custom manipulations
-          href: ../composition/interaction-tracker-manipulations.md
-          items:
-          - name: Snap points
-            href: ../composition/inertia-modifiers.md
-          - name: Pull-to-refresh
-            href: ../composition/source-modifiers.md
-    - name: Composition effects
-      href: ../composition/composition-effects.md
-      items:
-      - name: Composition shadows
-        href: ../composition/composition-shadows.md
-      - name: Composition lighting
-        href: ../composition/composition-lighting.md
-    - name: Composition brushes
-      href: ../composition/composition-brushes.md
-    - name: Composition native interoperation
-      href: ../composition/composition-native-interop.md
-    - name: Tailoring your UI
-      href: ../composition/composition-tailoring.md
-    - name: Using UWP XAML
-      href: ../composition/using-the-visual-layer-with-xaml.md
-      items:
-      - name: XAML lighting
-        href: ../composition/xaml-lighting.md
   - name: Windows as a service
     href: ../updates-and-versions/application-development-for-windows-as-a-service.md
   - name: Windows Runtime components
@@ -1210,85 +964,11 @@
       href: ../winrt-components/walkthrough-creating-a-simple-windows-runtime-component-and-calling-it-from-javascript.md
     - name: Raising events in Windows Runtime components
       href: ../winrt-components/raising-events-in-windows-runtime-components.md
-  - name: XAML platform
-    href: ../xaml-platform/index.md
-    items:
-    - name: XAML overview
-      href: ../xaml-platform/xaml-overview.md
-      items:
-      - name: XAML syntax guide
-        href: ../xaml-platform/xaml-syntax-guide.md
-        items:
-        - name: Property-path syntax
-          href: ../xaml-platform/property-path-syntax.md
-        - name: Move and draw commands syntax
-          href: ../xaml-platform/move-draw-commands-syntax.md
-      - name: XAML and whitespace
-        href: ../xaml-platform/xaml-and-whitespace.md
-      - name: XAML namescopes
-        href: ../xaml-platform/xaml-namescopes.md
-      - name: XAML namespaces and namespace mapping
-        href: ../xaml-platform/xaml-namespaces-and-namespace-mapping.md
-      - name: Template settings classes
-        href: ../xaml-platform/template-settings-classes.md
-      - name: x:Class attribute
-        href: ../xaml-platform/x-class-attribute.md
-      - name: x:DefaultBindMode attribute
-        href: ../xaml-platform/x-defaultbindmode-attribute.md
-      - name: x:DeferLoadStrategy attribute
-        href: ../xaml-platform/x-deferloadstrategy-attribute.md
-      - name: x:FieldModifier attribute
-        href: ../xaml-platform/x-fieldmodifier-attribute.md
-      - name: x:Key attribute
-        href: ../xaml-platform/x-key-attribute.md
-      - name: x:Load attribute
-        href: ../xaml-platform/x-load-attribute.md
-      - name: x:Name attribute
-        href: ../xaml-platform/x-name-attribute.md
-      - name: x:Phase attribute
-        href: ../xaml-platform/x-phase-attribute.md
-      - name: x:Uid directive
-        href: ../xaml-platform/x-uid-directive.md
-      - name: '{x:Bind} markup extension'
-        href: ../xaml-platform/x-bind-markup-extension.md
-      - name: '{Binding} markup extension'
-        href: ../xaml-platform/binding-markup-extension.md
-      - name: '{x:Null} markup extension'
-        href: ../xaml-platform/x-null-markup-extension.md
-      - name: XAML intrinsic data types
-        href: ../xaml-platform/xaml-intrinsic-data-types.md
-      - name: '{CustomResource} markup extension'
-        href: ../xaml-platform/customresource-markup-extension.md
-      - name: '{RelativeSource} markup extension'
-        href: ../xaml-platform/relativesource-markup-extension.md
-      - name: '{StaticResource} markup extension'
-        href: ../xaml-platform/staticresource-markup-extension.md
-      - name: '{TemplateBinding} markup extension'
-        href: ../xaml-platform/templatebinding-markup-extension.md
-      - name: '{ThemeResource} markup extension'
-        href: ../xaml-platform/themeresource-markup-extension.md
-    - name: Dependency properties overview
-      href: ../xaml-platform/dependency-properties-overview.md
-    - name: Custom dependency properties
-      href: ../xaml-platform/custom-dependency-properties.md
-    - name: Attached properties overview
-      href: ../xaml-platform/attached-properties-overview.md
-    - name: Custom attached properties
-      href: ../xaml-platform/custom-attached-properties.md
-    - name: Events and routed events overview
-      href: ../xaml-platform/events-and-routed-events-overview.md
 - name: People and places
   items:
   - name: Contacts, My People, and calendar
     href: ../contacts-and-calendar/index.md
     items:
-    - name: My People
-      href: ../contacts-and-calendar/my-people-support.md
-      items:
-      - name: My People sharing
-        href: ../contacts-and-calendar/my-people-sharing.md
-      - name: My People notifications
-        href: ../contacts-and-calendar/my-people-notifications.md
     - name: Select contacts
       href: ../contacts-and-calendar/selecting-contacts.md
     - name: Send email
@@ -1297,8 +977,6 @@
       href: ../contacts-and-calendar/sending-an-sms-message.md
     - name: Manage appointments
       href: ../contacts-and-calendar/managing-appointments.md
-    - name: Connect your app to actions on a contact card
-      href: ../contacts-and-calendar/integrating-with-contacts.md
   - name: Maps and location
     href: ../maps-and-location/index.md
     items:
@@ -1326,19 +1004,11 @@
       href: ../maps-and-location/guidelines-for-geofencing.md
     - name: Map style sheet reference
       href: ../maps-and-location/elements-of-map-style-sheet.md
-- name: Porting apps
-  items:
-  - name: Move from Windows Runtime 8.x to UWP
-  - name: Move from Windows Phone Silverlight to UWP
-  - name: Convert your web app to a PWA on Windows
-    href: /windows/apps/publish/publish-your-app/turn-your-website-pwa?pivots=store-installer-pwa
 - name: Threading and async programming
   href: ../threading-async/index.md
   items:
   - name: Asynchronous programming (UWP apps)
     href: ../threading-async/asynchronous-programming-universal-windows-platform-apps.md
-  - name: Asynchronous programming in C++/CX (UWP apps)
-    href: ../threading-async/asynchronous-programming-in-cpp-universal-windows-platform-apps.md
   - name: Best practices for using the thread pool
     href: ../threading-async/best-practices-for-using-the-thread-pool.md
   - name: Call asynchronous APIs in C# or Visual Basic
@@ -1351,7 +1021,7 @@
     href: ../threading-async/use-a-timer-to-submit-a-work-item.md
   - name: Using Windows Runtime objects in a multithreaded environment
     href: ../threading-async/using-windows-runtime-objects-in-a-multithreaded-environment.md
-- name: User interface and input
+- name: User interface
   href: ../ui-input/index.md
   items:
   - name: App navigation
@@ -1364,6 +1034,8 @@
     href: ../ui-input/mica-uwp.md
   - name: Reveal focus
     href: ../ui-input/reveal-focus.md
+  - name: Web view
+    href: ../ui-input/web-view.md
   - name: Show multiple views
     items:
     - name: Show multiple views
@@ -1372,3 +1044,13 @@
       href: ../ui-input/app-window.md
     - name: Use ApplicationView
       href: ../ui-input/application-view.md
+  - name: Visual layer
+    items:
+    - name: Overview
+      href: ../composition/visual-layer-in-desktop-apps.md
+    - name: Visual layer in Win32
+      href: ../composition/using-the-visual-layer-with-win32.md
+    - name: Visual layer in WPF
+      href: ../composition/using-the-visual-layer-with-wpf.md
+    - name: Visual layer in WinForms
+      href: ../composition/using-the-visual-layer-with-windows-forms.md
