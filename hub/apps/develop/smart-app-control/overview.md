@@ -2,7 +2,7 @@
 title: Smart App Control
 description: Overview of Smart App Control, a Windows feature that protects users from untrusted or potentially dangerous code.
 ms.topic: concept-article
-ms.date: 07/15/2025
+ms.date: 11/18/2025
 # customer intent: As a Windows developer, I want to understand how Smart App Control works so that I can ensure my apps are compatible and secure.
 ---
 
@@ -17,13 +17,11 @@ Malware, Potentially Unwanted Apps (PUA), and unknown, unsigned code are blocked
 Smart App Control is designed to protect a device for its entire lifetime. As such, it can only be enabled on a clean install of a version of Windows that contains the Smart App Control feature. Additionally, Smart App Control is only enabled in certain regions. This feature is expected to roll out to additional regions soon.
 
 - Windows 11, version 22572 or higher,
-- A clean Windows install,
+- A clean Windows install
 
   > [!NOTE]
   > [Resetting your device](/windows-hardware/service/desktop/resetting-the-pc) counts as a clean Windows install.
-
-- North America or Europe
-
+  
 ## Smart App Control stages
 
 Smart App Control can either run in *evaluation mode* or *enforcement mode*.
@@ -46,6 +44,10 @@ Go to **Settings** > **Windows Security** > **App and Browser Control**.
 - If **Evaluation** is selected, Smart App Control is running in evaluation mode.
 - If **Off** is selected, Smart App Control is not running on this device.
 
+### What makes somebody a good candidate for Smart App Control?
+
+Essentially, we're looking to see if Smart App Control is a good fit for your device or if it's going to get in your way too often. **In most cases Smart App Control automatically turns on** to protect against untrusted or malicious apps. However, there are some legitimate tasks that corporate users, developers, or others do regularly that might not be a great experience with Smart App Control running. **If we detect that you're one of those users, we automatically turn Smart App Control off** so you can work with fewer interruptions.
+
 ### Will I be notified when Smart App Control enters enforcement mode?
 
 Yes. You will receive a [Toast Notification](/windows/apps/design/shell/tiles-and-notifications/toast-notifications-overview) when Smart App Control enters enforcement mode.
@@ -58,4 +60,5 @@ Note that some older Microsoft binaries are considered unsafe because attackers 
 
 ## Related content
 
-- [What is Smart App Control?](https://support.microsoft.com/topic/what-is-smart-app-control-285ea03d-fa88-4d56-882e-6698afdb7003)
+- [Smart App Control FAQs](https://support.microsoft.com/topic/what-is-smart-app-control-285ea03d-fa88-4d56-882e-6698afdb7003)
+
