@@ -1,14 +1,15 @@
 ---
-title: PowerToys Workspaces utility for Windows
-description: The PowerToys Workspaces utility is a desktop manager that can efficiently launch a set of applications to custom positions and configurations.
-ms.date: 12/05/2024
-ms.topic: article
+title: PowerToys Workspaces Utility for Windows Desktop Management
+description: Learn how to use PowerToys Workspaces utility to efficiently launch applications in custom positions and configurations. Create desktop layouts, add CLI arguments, and manage workspaces with this Windows desktop manager tool.
+ms.date: 08/20/2025
+ms.topic: concept-article
 no-loc: [PowerToys, Windows, Win]
+# customer intent: As a Windows power user, I want to learn how to use the Workspaces utility for Windows.
 ---
 
-# Workspaces utility
+# Workspaces utility for Windows desktop management
 
-PowerToys Workspaces is a desktop manager utility for launching a set of applications to custom positions and configurations with a single click. This gets you into your ideal desktop state for any project or activity faster. You can capture your desktop state as a new workspace using the editor, add arguments to apps to configure their state on launch, and pin the workspace as a desktop shortcut for quick-launching. Launching the workspace will launch all apps to their assigned positions.
+PowerToys Workspaces is a desktop manager utility that helps you launch applications to custom positions and configurations with a single click. This Windows desktop management tool gets you into your ideal desktop state for any project or activity faster. You can capture your desktop state as a new workspace using the editor, add arguments to apps to configure their state on launch, and pin the workspace as a desktop shortcut for quick-launching.
 
 ## Enabling
 
@@ -18,29 +19,29 @@ To start using Workspaces, enable it in the PowerToys Settings.
 
 Open the editor using by selecting "Launch editor" from PowerToys Workspaces settings or by using the shortcut <kbd>⊞ Win</kbd>+<kbd>Ctrl</kbd>+<kbd>`</kbd>.
 
-![Workspaces Editor](../images/powertoys-workspaces/workspaces_editor.png)
+:::image type="content" source="images/workspaces/workspaces_editor.png" alt-text="Screenshot of PowerToys Workspaces editor interface showing workspace creation options.":::
 
- Click "+ Create workspace" to invoke the Capture experience - in this view, the desktop is fully functional and you are able to open, close, and reposition apps to get your apps into the desired layout. Once you have arranged the apps how you would like, select "Capture".
+Click "+ Create workspace" to invoke the Capture experience - in this view, the desktop is fully functional and you are able to open, close, and reposition apps to get your apps into the desired layout. Once you have arranged the apps how you would like, select "Capture".
 
-![Capture experience](../images/powertoys-workspaces/capture_ux.png)
+:::image type="content" source="images/workspaces/capture_ux.png" alt-text="Screenshot of PowerToys Workspaces capture experience showing app arrangement options.":::
 
 After capturing, you will enter the editor where you can name the workspace, adjust window sizes, add command line interface (CLI) arguments, remove apps, and create a desktop shortcut before finally saving the workspace.
 
-![Edit screen after capture](../images/powertoys-workspaces/post_capture_edit.png)
+:::image type="content" source="images/workspaces/post_capture_edit.png" alt-text="Screenshot of PowerToys Workspaces editor interface after capturing showing workspace editing options.":::
 
 ## Launching a workspace
 
 Launch a workspace by either selecting "Launch" from the list of workspaces in the editor, or by using a desktop shortcut if you chose to create one when saving the workspace originally. Shortcuts can also be pinned to the taskbar for convenient launching.
 
-![Workspaces methods](../images/powertoys-workspaces/launch_buttons.png)
+![Workspaces methods](images/workspaces/launch_buttons.png)
 
 While the workspace launches, PowerToys will display a dialog box presenting the status of each app. Each app will have one of the following statuses:
 
 | Symbol      | Status    |
 |-------------|-----------|
-| ![Green checkmark](../images/powertoys-workspaces/checkmark.png) | The app has successfully launched and repositioned. |
-| ![Loading circle](../images/powertoys-workspaces/spinner.png) | The app is in the process of launching and moving to the correct position. |
-| ![Red X](../images/powertoys-workspaces/failed.png) | The app has failed to launch. |
+| ![Green checkmark](images/workspaces/checkmark.png) | The app has successfully launched and repositioned. |
+| ![Loading circle](images/workspaces/spinner.png) | The app is in the process of launching and moving to the correct position. |
+| ![Red X](images/workspaces/failed.png) | The app has failed to launch. |
 
 The dialog box will dismiss itself once all apps have properly launched and been arranged in their desired positions. You can also dismiss the dialog yourself at any time, or use it to cancel the launch.
 
@@ -55,7 +56,7 @@ Start by launching the editor and selecting the workspace you would like to edit
 
 To launch apps in a desired state, CLI arguments can be added to each app in their respective dropdown menus. These arguments are specific to the app itself and are called alongside the app when launched. In the below example, Visual Studio Code (VS Code) is launched to the file provided at the path and Terminal is launched to the "Ubuntu" profile.
 
-![CLI arguments in editor](../images/powertoys-workspaces/cli_args.png)
+![CLI arguments in editor](images/workspaces/cli_args.png)
 
 You can find more information on VS Code and Terminal CLI arguments can be found below:
 
@@ -79,7 +80,7 @@ Different apps may behave differently on launch if there is already an existing 
 For example, VS Code will launch a new window by default, but should a user prefer to move the existing window, the `--reuse-window` CLI argument can be added to VS Code's CLI arguments.
 
 > [!NOTE]
-> Some apps are "single-instance" applications, meaning that there may only be one active instance of the app open at a time. One example of this is the Windows Settings app. These apps, if already active, will be repositioned by default, and new instances cannot be launched.
+> Some apps are "single-instance" applications, meaning that there may only be one active instance of the app open at a time. One example of this is Windows Settings. These apps, if already active, will be repositioned by default, and new instances cannot be launched.
 
 ## Frequently Asked Questions
 

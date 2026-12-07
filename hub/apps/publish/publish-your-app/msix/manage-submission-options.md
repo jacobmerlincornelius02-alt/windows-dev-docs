@@ -6,7 +6,7 @@ ms.topic: how-to
 ms.localizationpriority: medium
 ---
 
-# Submission options for MSIX app
+# Manage submission options for MSIX apps
 
 The **Submission options** page of the app submission process is where you can provide more information to help us test your product properly. This is an optional step, but is recommended for many submissions. You can also optionally set publishing hold options if you want to delay the publishing process.
 
@@ -33,16 +33,6 @@ Choose **Start publishing this submission on** to ensure that the submission is 
 You can change this release date after submitting your product, as long as it hasn’t entered the Publish step yet.
 
 As noted earlier, if you want to specify certain dates for your submission to be published, use the **Publish this submission as soon as it passes certification (or per dates you selected in the Schedule section)** and leave the **Publishing hold options** set to the default selection. Using the **Start publishing this submission on** option means that your submission will not start the publishing process until that date, but delays during certification or publishing could cause the actual release date to be later than the date you select.
-
-### Restricted capabilities
-
-If we detect that your packages declare any [restricted capabilities](/windows/uwp/packaging/app-capability-declarations#restricted-capabilities), you’ll need to provide info in this section in order to receive approval. For each capability, tell us why your app needs to declare the capability and how it is used. Be sure to provide as much detail as possible to help us understand why your product needs to declare the capability.
-
-During the certification process, our testers will review the info you provide to determine whether your submission is approved to use the capability. Note that this may add some additional time for your submission to complete the certification process. If we approve your use of the capability, your app will continue through the rest of the certification process. You generally will not have to repeat the capability approval process when you submit updates to your app (unless you declare additional capabilities).
-
-If we don’t approve your use of the capability, your submission will fail certification, and we will provide feedback in the certification report. You then have the option to create a new submission and upload packages which don’t declare the capability, or, if applicable, address any issues related to your use of the capability and request approval in a new submission.
-
-Note that there are some restricted capabilities which will very rarely be approved. For more info about each restricted capability, see [App capability declarations](/windows/uwp/packaging/app-capability-declarations#restricted-capabilities).
 
 ## Notes for certification
 
@@ -72,39 +62,12 @@ When considering what to write, remember:
 
 - **Services and external components must be online and available.** If your app needs to connect to a service in order to function, make sure that the service will be online and available. Include any information about the service that testers will need, such as login info. If your app can't connect to a service it needs during testing, it may fail certification.
 
-## App submission controls
+### Restricted capabilities
 
-Submission controls let you manage your app submission more easily. You can delete a draft submission, cancel a review process, or make your app unavailable.
+If we detect that your packages declare any [restricted capabilities](/windows/uwp/packaging/app-capability-declarations#restricted-capabilities), you’ll need to provide info in this section in order to receive approval. For each capability, tell us why your app needs to declare the capability and how it is used. Be sure to provide as much detail as possible to help us understand why your product needs to declare the capability.
 
-### Delete draft submissions and apps
+During the certification process, our testers will review the info you provide to determine whether your submission is approved to use the capability. Note that this may add some additional time for your submission to complete the certification process. If we approve your use of the capability, your app will continue through the rest of the certification process. You generally will not have to repeat the capability approval process when you submit updates to your app (unless you declare additional capabilities).
 
-To delete a draft submission, follow these steps:
+If we don’t approve your use of the capability, your submission will fail certification, and we will provide feedback in the certification report. You then have the option to create a new submission and upload packages which don’t declare the capability, or, if applicable, address any issues related to your use of the capability and request approval in a new submission.
 
-1. Go to the Apps and Games overview page and open the app you want to delete. You can only delete an app that is not submitted or live on the Store.
-1. From the **Product submission** (or product update card in case of an update submission) card, click **Delete submission**.
-1. Confirm that you want to delete the app submission and all its information.
-
-If there are no remaining draft submissions, you can delete your app.
-
-1. Go to the app overview page for the app you want to delete.
-1. Beside the app name click on 3 dots and then click **Delete product**.
-1. Confirm that you want to delete the app.
-
-### Cancel certification
-
-To cancel certification, follow these steps:
-
-1. Go to the Apps and Games overview page and open the app you submitted for review or certification.
-1. Navigate to the Application overview page for your app.
-1. From the **Certification status** card under Product release section, click on 3 dots on the far right side and then click on **Cancel certification**.
-1. Confirm that you want to cancel the review process.
-
-### Make product available or unavailable
-
-To make your app unavailable without deleting it from the store, follow the following steps.
-
-1. Go to the Apps and Games overview page and open the app you want to make unavailable.
-1. From the Store presence card under Product release section, turn off the toggle switch to make product unavailable.
-1. Confirm that you want to make your app unavailable.
-
-To make your app available again, perform the same steps as above, but turn on the toggle switch instead.
+Note that there are some restricted capabilities which will very rarely be approved. For more info about each restricted capability, see [App capability declarations](/windows/uwp/packaging/app-capability-declarations#restricted-capabilities).

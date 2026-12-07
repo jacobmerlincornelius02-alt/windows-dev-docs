@@ -8,7 +8,7 @@ ms.localizationpriority: medium
 
 # The app certification process for MSIX app
 
-When you finish creating your app's submission and click **Submit to the Store**, the submission enters the certification step. This process can take up to three business days. After your submission passes certification, on an average, customers will be able to see the app’s listing within 15 minutes depending on their location. You'll be notified when your submission is published, and the app's status in the dashboard will be **In the Store**.
+When you finish creating your app's submission and click **Submit to the Store**, the submission enters the certification step. This process can take up to three business days. After your submission passes certification, on average, customers will be able to see the app’s listing within 15 minutes, depending on their location. You'll be notified when your submission is published, and the app's status in the dashboard will be **In the Store**.
 
 ## Preprocessing
 
@@ -35,13 +35,18 @@ When your app passes certification, it's ready to move to the **Publishing** pro
 
 ## Publishing
 
-Your app's packages are digitally signed to protect them against tampering after they have been released. Once this phase has begun, you can no longer cancel your submission or change its release date.
+Your app's packages are digitally signed by Microsoft to protect them against tampering after they have been released. The Microsoft Store automatically signs all MSIX/AppX packages with a Microsoft certificate, which ensures that customers can trust and install your app without security warnings.
 
-The publishing process take a few minutes and on an average, customers will be able to see the app’s listing within 15 minutes depending on their location.
+You don’t need to provide your own code signing certificate for Store distribution—the Store handles this automatically. Once this phase has begun, you can no longer cancel your submission or change its release date.
+
+The publishing process takes a few minutes and on average, customers will be able to see the app’s listing within 15 minutes, depending on their location.
 
 ## In the Store
 
 After successfully going through the steps above, the submission's status will change from **Publishing** to **In the Store**. Your submission will then be available in the Microsoft Store for customers to download (unless you have chosen another [Discoverability](./visibility-options.md#discoverability) option).
+
+>[!TIP]
+> To refer to common questions, please refer to [Frequently Asked Questions](../../faq/get-your-app-certified.md) section.
 
 > [!NOTE]
 > We also conduct spot checks of apps after they've been published so we can identify potential problems and ensure that your app complies with all of the [Microsoft Store Policies](../../store-policies.md). If we find any problems, you'll be notified about the issue and how to fix it, if applicable, or if it has been removed from the Store.

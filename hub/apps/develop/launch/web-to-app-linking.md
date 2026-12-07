@@ -10,6 +10,9 @@ ms.localizationpriority: medium
 
 # Enable apps for websites using app URI handlers
 
+> [!IMPORTANT]
+> **Packaging required.** The `windows.appUriHandler` extension used in this feature requires a **packaged app** — either a full MSIX package or a sparse package (packaging with external location). If your app is currently unpackaged, you must first grant it a package identity. For guidance, see [Grant identity to an unpackaged app](/windows/apps/desktop/modernize/grant-identity-to-nonpackaged-apps-overview). For handling custom `myapp://` URI schemes in an unpackaged app, see [Handle URI activation](handle-uri-activation.md) instead.
+
 Apps for Websites associates your app with a website so that when someone opens a link to your website, your app is launched instead of opening the browser. If your app is not installed, your website opens in the browser as usual. Users can trust this experience because only verified content owners can register for a link. Users will be able to check all of their registered web-to-app links by going to Settings > Apps > Apps for websites.
 
 > [!IMPORTANT]
@@ -63,6 +66,21 @@ Create a JSON file (without the .json file extension) named **windows-app-web-li
 
 Windows will make an https connection to your website and will look for the corresponding JSON file on your web server.
 
+### Subdomain support
+
+If your app manifest includes both a main domain (for example, `example.com`) and wildcard subdomains (for example, `*.example.com`), you need to add the `allowSubdomains` field to your JSON file to enable subdomain linking. Without this field, links to subdomains will open in the browser instead of your app.
+
+``` JSON
+[{
+  "packageFamilyName" : "Your app's package family name, e.g MyApp_9jmtgj1pbbz6e",
+  "paths" : [ "*" ],
+  "excludePaths" : [ "/news/*", "/blog/*" ],
+  "allowSubdomains" : true
+ }]
+```
+
+When `allowSubdomains` is set to `true`, links to subdomains like `subdomain.example.com/path` will correctly open in your app instead of the browser.
+
 ### Wildcards
 
 The JSON file example above demonstrates the use of wildcards. Wildcards allow you to support a wide variety of links with fewer lines of code. Web-to-app linking supports two types of wildcards in the JSON file:
@@ -89,6 +107,9 @@ If you have two apps that you would like to link to your website, list both of t
   "paths": [ "/example/*", "/links/*" ]
  }]
 ```
+
+> [!NOTE]
+> If your apps need to support subdomains, add `"allowSubdomains": true` to each app entry in the JSON file.
 
 To provide the best experience for your users, use exclude paths to make sure that online-only content is excluded from the supported paths in your JSON file.
 
